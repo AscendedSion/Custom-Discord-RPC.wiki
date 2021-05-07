@@ -1,4 +1,6 @@
 Welcome to the Custom-Discord-RPC wiki!
+
+
 How do i use CustomDiscordRPC?
 
 
